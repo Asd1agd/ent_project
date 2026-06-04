@@ -11,7 +11,6 @@ The repository houses the source code, hardware firmware, simulation environment
 * **Project 2 (ESP32 QR Navigation):** A physical hardware implementation using MicroROS on an ESP32 microcontroller for grid-based navigation via QR code localization.
 * **Project 3 (STM32 Magnetic Strip & RFID Navigation):** An embedded STM32 system that combines magnetic line-following with RFID position verification and LoRa-based telemetry.
 
-**Video explanation:** [Link to video](#)
 
 
 ## Project Structure
