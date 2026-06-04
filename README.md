@@ -1,5 +1,5 @@
 
-# Goat Robotics Internship Documentation
+# Internship Documentation
 
 ## About This Repository
 This repository serves as a comprehensive technical archive of the work completed by Atharav Dabhade during a 4-month internship at Goat Robotics. The primary focus of these developments is on modern autonomous robotics—specifically designing, simulating, and implementing navigation and control systems for Autonomous Mobile Robots (AMRs) and Automated Guided Vehicles (AGVs). 
