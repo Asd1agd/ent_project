@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/msg/microros_feedback__type_support.cpp.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/msg/microros_feedback__type_support.cpp.o.d"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/msg/microros_log__type_support.cpp.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/msg/microros_log__type_support.cpp.o.d"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/srv/microros_cancel_goal__type_support.cpp.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/srv/microros_cancel_goal__type_support.cpp.o.d"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/srv/microros_send_goal__type_support.cpp.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_custom_interfaces/srv/microros_send_goal__type_support.cpp.o.d"
+  "libmicro_ros_custom_interfaces__rosidl_typesupport_cpp.pdb"
+  "libmicro_ros_custom_interfaces__rosidl_typesupport_cpp.so"
+  "rosidl_typesupport_cpp/micro_ros_custom_interfaces/msg/microros_feedback__type_support.cpp"
+  "rosidl_typesupport_cpp/micro_ros_custom_interfaces/msg/microros_log__type_support.cpp"
+  "rosidl_typesupport_cpp/micro_ros_custom_interfaces/srv/microros_cancel_goal__type_support.cpp"
+  "rosidl_typesupport_cpp/micro_ros_custom_interfaces/srv/microros_send_goal__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/micro_ros_custom_interfaces__rosidl_typesupport_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

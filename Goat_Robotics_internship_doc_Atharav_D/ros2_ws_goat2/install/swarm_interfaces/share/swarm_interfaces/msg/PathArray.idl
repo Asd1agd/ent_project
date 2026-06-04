@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from swarm_interfaces/msg/PathArray.msg
+// generated code does not contain a copyright notice
+
+
+module swarm_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "PathArray.msg" "\n"
+      "Represents a list of movement commands for a robot.")
+    struct PathArray {
+      @verbatim (language="comment", text=
+        "Format:" "\n"
+        "- Positive integers: Move forward by that number of units (e.g., 10 = forward 10 units)" "\n"
+        "- Negative values:" "\n"
+        "  - -3 = Turn right" "\n"
+        "  - -6 = Turn left" "\n"
+        "Example:" "\n"
+        "path = [10, -6, 5, -3, 3]" "\n"
+        "Meaning: Forward 10 → Turn left → Forward 5 → Turn right → Forward 3")
+      sequence<int32> path;
+    };
+  };
+};

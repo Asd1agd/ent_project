@@ -1,0 +1,12 @@
+msg/MicrorosFeedback.idl
+msg/MicrorosFeedback.msg
+msg/MicrorosLog.idl
+msg/MicrorosLog.msg
+srv/MicrorosCancelGoal.idl
+srv/MicrorosCancelGoal.srv
+srv/MicrorosCancelGoal_Request.msg
+srv/MicrorosCancelGoal_Response.msg
+srv/MicrorosSendGoal.idl
+srv/MicrorosSendGoal.srv
+srv/MicrorosSendGoal_Request.msg
+srv/MicrorosSendGoal_Response.msg

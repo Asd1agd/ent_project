@@ -1,0 +1,8 @@
+[console_scripts]
+Odom_generator = micro_ros_server.Odom_generator:main
+cmd_vel_republisher = micro_ros_server.cmd_vel_republisher:main
+odom_to_pose_publisher = micro_ros_server.odom_to_pose_publisher:main
+qr_array_proceser = micro_ros_server.qr_array_proceser:main
+qr_array_server = micro_ros_server.qr_array_server:main
+virtual_qr_publisher = micro_ros_server.virtual_qr_publisher:main
+

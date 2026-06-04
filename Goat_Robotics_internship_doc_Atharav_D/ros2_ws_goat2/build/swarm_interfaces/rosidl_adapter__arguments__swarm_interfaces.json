@@ -1,0 +1,7 @@
+{
+  "package_name": "swarm_interfaces",
+  "non_idl_tuples": [
+    "/home/asd/ros2_ws_goat2/src/swarm_interfaces:msg/PathArray.msg",
+    "/home/asd/ros2_ws_goat2/src/swarm_interfaces:action/StringListSend.action"
+  ]
+}

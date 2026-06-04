@@ -1,0 +1,10 @@
+[console_scripts]
+esp_client_fake_1 = multi_robo_simulator.esp_client_fake_1:main
+esp_client_fake_2 = multi_robo_simulator.esp_client_fake_2:main
+esp_client_fake_3 = multi_robo_simulator.esp_client_fake_3:main
+esp_client_fake_4 = multi_robo_simulator.esp_client_fake_4:main
+esp_client_fake_5 = multi_robo_simulator.esp_client_fake_5:main
+esp_client_fake_6 = multi_robo_simulator.esp_client_fake_6:main
+robot_spawner = multi_robo_simulator.robot_spawner:main
+server_gui = multi_robo_simulator.server_gui:main
+

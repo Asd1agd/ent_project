@@ -1,0 +1,17 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/msg/_microros_feedback_s.c.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/msg/_microros_feedback_s.c.o.d"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/msg/_microros_log_s.c.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/msg/_microros_log_s.c.o.d"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/srv/_microros_cancel_goal_s.c.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/srv/_microros_cancel_goal_s.c.o.d"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/srv/_microros_send_goal_s.c.o"
+  "CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_custom_interfaces/srv/_microros_send_goal_s.c.o.d"
+  "rosidl_generator_py/micro_ros_custom_interfaces/libmicro_ros_custom_interfaces__rosidl_generator_py.pdb"
+  "rosidl_generator_py/micro_ros_custom_interfaces/libmicro_ros_custom_interfaces__rosidl_generator_py.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/micro_ros_custom_interfaces__rosidl_generator_py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

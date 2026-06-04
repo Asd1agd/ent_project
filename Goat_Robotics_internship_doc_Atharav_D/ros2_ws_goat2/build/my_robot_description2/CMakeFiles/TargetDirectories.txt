@@ -1,0 +1,9 @@
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/uninstall.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/my_robot_description2_uninstall.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/test.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/edit_cache.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/rebuild_cache.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/list_install_components.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/install.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/install/local.dir
+/home/asd/ros2_ws_goat2/build/my_robot_description2/CMakeFiles/install/strip.dir

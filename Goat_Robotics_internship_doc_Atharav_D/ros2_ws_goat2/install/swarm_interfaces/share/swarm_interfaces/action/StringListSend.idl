@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from swarm_interfaces/action/StringListSend.action
+// generated code does not contain a copyright notice
+
+
+module swarm_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "StringListSend.action")
+    struct StringListSend_Goal {
+      sequence<string> input;
+    };
+    struct StringListSend_Result {
+      string result;
+    };
+    struct StringListSend_Feedback {
+      string feedback;
+    };
+  };
+};

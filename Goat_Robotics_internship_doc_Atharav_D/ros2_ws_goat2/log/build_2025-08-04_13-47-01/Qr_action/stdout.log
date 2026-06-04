@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/Qr_action/Qr_action.egg-info
+writing ../../build/Qr_action/Qr_action.egg-info/PKG-INFO
+writing dependency_links to ../../build/Qr_action/Qr_action.egg-info/dependency_links.txt
+writing entry points to ../../build/Qr_action/Qr_action.egg-info/entry_points.txt
+writing requirements to ../../build/Qr_action/Qr_action.egg-info/requires.txt
+writing top-level names to ../../build/Qr_action/Qr_action.egg-info/top_level.txt
+writing manifest file '../../build/Qr_action/Qr_action.egg-info/SOURCES.txt'
+reading manifest file '../../build/Qr_action/Qr_action.egg-info/SOURCES.txt'
+writing manifest file '../../build/Qr_action/Qr_action.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/asd/ros2_ws_goat2/build/Qr_action/build
+creating /home/asd/ros2_ws_goat2/build/Qr_action/build/lib
+creating /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action
+copying Qr_action/Qr_server.py -> /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action
+copying Qr_action/Qr_client.py -> /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action
+copying Qr_action/__init__.py -> /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action
+running install
+running install_lib
+creating /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action
+copying /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action/Qr_server.py -> /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action
+copying /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action/Qr_client.py -> /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action
+copying /home/asd/ros2_ws_goat2/build/Qr_action/build/lib/Qr_action/__init__.py -> /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action
+byte-compiling /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action/Qr_server.py to Qr_server.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action/Qr_client.py to Qr_client.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/asd/ros2_ws_goat2/install/Qr_action/share/ament_index
+creating /home/asd/ros2_ws_goat2/install/Qr_action/share/ament_index/resource_index
+creating /home/asd/ros2_ws_goat2/install/Qr_action/share/ament_index/resource_index/packages
+copying resource/Qr_action -> /home/asd/ros2_ws_goat2/install/Qr_action/share/ament_index/resource_index/packages
+copying package.xml -> /home/asd/ros2_ws_goat2/install/Qr_action/share/Qr_action
+running install_egg_info
+Copying ../../build/Qr_action/Qr_action.egg-info to /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action-0.0.0-py3.10.egg-info
+running install_scripts
+Installing Qr_client script to /home/asd/ros2_ws_goat2/install/Qr_action/lib/Qr_action
+Installing Qr_server script to /home/asd/ros2_ws_goat2/install/Qr_action/lib/Qr_action
+writing list of installed files to '/home/asd/ros2_ws_goat2/build/Qr_action/install.log'

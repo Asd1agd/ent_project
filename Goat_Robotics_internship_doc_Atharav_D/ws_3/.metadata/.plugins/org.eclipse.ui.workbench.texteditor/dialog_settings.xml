@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<item key="replaceBarOpen" value="false"/>
+	<list key="searchhistory">
+		<item value="can_rx_complete"/>
+		<item value="va_start"/>
+		<item value="qr"/>
+		<item value="print_log"/>
+		<item value="Lora_Send"/>
+		<item value="current_angle_rad"/>
+		<item value="teli_data"/>
+		<item value="last_odom"/>
+		<item value="last_update"/>
+		<item value="py_Send"/>
+		<item value="current_RFID_tag"/>
+		<item value="rx_buffer"/>
+		<item value="RFID_tag"/>
+		<item value="while"/>
+		<item value="hdma_usart2_rx"/>
+	</list>
+</section>

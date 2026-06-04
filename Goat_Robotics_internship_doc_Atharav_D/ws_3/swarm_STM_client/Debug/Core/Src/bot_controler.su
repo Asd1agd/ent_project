@@ -1,0 +1,14 @@
+../Core/Src/bot_controler.c:20:7:fmap	32	static
+../Core/Src/bot_controler.c:25:7:calculate_sensor_centroid	32	static
+../Core/Src/bot_controler.c:48:7:calculate_robot_angle	56	static
+../Core/Src/bot_controler.c:78:15:millis	8	static
+../Core/Src/bot_controler.c:115:6:pid_init	24	static
+../Core/Src/bot_controler.c:132:7:pid_run	176	static
+../Core/Src/bot_controler.c:265:6:correction_zero_timer_internal	16	static
+../Core/Src/bot_controler.c:276:6:init_controler	8	static
+../Core/Src/bot_controler.c:290:6:correction_zero_timer	16	static
+../Core/Src/bot_controler.c:295:7:get_error_linear	136	static
+../Core/Src/bot_controler.c:327:7:get_error_angular	336	static
+../Core/Src/bot_controler.c:392:8:Apex_Bot_move	368	static
+../Core/Src/bot_controler.c:448:8:Apex_Bot_motor_stop	4	static
+../Core/Src/bot_controler.c:455:7:most_recent_detected_qr	16	static

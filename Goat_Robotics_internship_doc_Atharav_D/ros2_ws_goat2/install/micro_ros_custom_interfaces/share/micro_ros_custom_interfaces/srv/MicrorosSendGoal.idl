@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from micro_ros_custom_interfaces/srv/MicrorosSendGoal.srv
+// generated code does not contain a copyright notice
+
+
+module micro_ros_custom_interfaces {
+  module srv {
+    struct MicrorosSendGoal_Request {
+      string input;
+    };
+    struct MicrorosSendGoal_Response {
+      string result;
+    };
+  };
+};

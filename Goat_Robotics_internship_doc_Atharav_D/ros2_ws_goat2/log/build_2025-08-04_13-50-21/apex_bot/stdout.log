@@ -1,0 +1,37 @@
+[35m[1mConsolidate compiler generated dependencies of target nav2_qr_controller[0m
+[35m[1mConsolidate compiler generated dependencies of target qr_detection_node[0m
+[ 50%] Built target nav2_qr_controller
+[100%] Built target qr_detection_node
+-- Install configuration: "Release"
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/lib/libnav2_qr_controller.so
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/lib/apex_bot/qr_detection_node
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include/
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include//nav2_qr_controller
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include//nav2_qr_controller/qr_controller.hpp
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include//nav2_qr_controller/qr_navigate_action.hpp
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/config
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/config/dm_map.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/config/qr_controller_params.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/launch
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/qr_controller_plugin.xml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/library_path.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/library_path.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/package_run_dependencies/apex_bot
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/parent_prefix_path/apex_bot
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/ament_prefix_path.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/path.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/path.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.bash
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.zsh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.dsv
+-- Installing: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/package.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/packages/apex_bot
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/nav2_core__pluginlib__plugin/apex_bot
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/apex_botConfig.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/apex_botConfig-version.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/package.xml

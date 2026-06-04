@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from micro_ros_custom_interfaces/srv/MicrorosCancelGoal.srv
+// generated code does not contain a copyright notice
+
+
+module micro_ros_custom_interfaces {
+  module srv {
+    struct MicrorosCancelGoal_Request {
+      boolean cancel_flag;
+    };
+    struct MicrorosCancelGoal_Response {
+      string result;
+    };
+  };
+};

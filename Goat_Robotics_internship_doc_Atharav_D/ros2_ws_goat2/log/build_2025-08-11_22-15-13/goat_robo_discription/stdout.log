@@ -1,0 +1,125 @@
+-- Install configuration: ""
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/goat robo
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/goat robo/goat_robo.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/imu_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/imu_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/my_robot.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/mobile_base_gazebo.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/lidar_sensor.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/common_properties.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/testbed.gazebo
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/materials.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/testbed.urdf.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/testbed.trans
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/mobile_base.xacro
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/gazibo_goat.launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/bringup_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/cloned_multi_tb3_simulation_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/localization_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/navigation_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/tb3_simulation_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/unique_multi_tb3_simulation_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/slam_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/rviz_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_nav2_bringup_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_localization_launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/multi_robot_bringup.launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_robo_sim_3dmap.launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_robo_sim_nav2.launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/gazibo_goat_spawn.launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_robo_sim.launch.py
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz/robot_config.rviz
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz/tb3_navigation2.rviz
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz/robot_config2.rviz
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot5_bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot2_bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot6_bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot1_bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/gz_bridge_config.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot4_bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot3_bridge_config_template.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/tugbot_warehouse (copy).sdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/warehouse_smaller.sdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/my_world.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/tugbot_warehouse.sdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/wrhouse_sl.sdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/test_world.sdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/my_world2.sdf
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/dummy_link_1.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/imu_link_1.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_4.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/right_wheel_1.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_2.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_1.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/lidar_link_1.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_3.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/left_wheel_1.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/base_link.stl
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//map
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//map/my_map.pgm
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//map/my_map.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config/glim_cpu_config.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config/nav2_params.yaml
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config/glim_config.json
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/ament_index/resource_index/package_run_dependencies/goat_robo_discription
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/ament_index/resource_index/parent_prefix_path/goat_robo_discription
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/ament_prefix_path.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/path.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/path.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.bash
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.sh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.zsh
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.dsv
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/package.dsv
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/ament_index/resource_index/packages/goat_robo_discription
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/cmake/goat_robo_discriptionConfig.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/cmake/goat_robo_discriptionConfig-version.cmake
+-- Up-to-date: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/package.xml

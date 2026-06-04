@@ -1,0 +1,180 @@
+[0.077s] Invoking command in '/home/asd/ros2_ws_goat2/build/swarm_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/swarm_interfaces -- -j8 -l8
+[0.818s] [ 10%] Built target swarm_interfaces__rosidl_generator_c
+[0.818s] [ 12%] Built target swarm_interfaces__cpp
+[0.819s] [ 12%] Built target ament_cmake_python_copy_swarm_interfaces
+[0.819s] [ 23%] Built target swarm_interfaces__rosidl_typesupport_fastrtps_c
+[0.819s] [ 33%] Built target swarm_interfaces__rosidl_typesupport_cpp
+[0.819s] [ 43%] Built target swarm_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.819s] [ 53%] Built target swarm_interfaces__rosidl_typesupport_introspection_c
+[0.820s] [ 64%] Built target swarm_interfaces__rosidl_typesupport_c
+[0.824s] [ 74%] Built target swarm_interfaces__rosidl_typesupport_introspection_cpp
+[0.825s] [ 74%] Built target swarm_interfaces
+[0.825s] [ 76%] Built target swarm_interfaces__py
+[0.826s] [ 84%] Built target swarm_interfaces__rosidl_generator_py
+[0.827s] [ 89%] Built target swarm_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[0.827s] [ 94%] Built target swarm_interfaces__rosidl_typesupport_c__pyext
+[0.827s] [100%] Built target swarm_interfaces__rosidl_typesupport_introspection_c__pyext
+[0.940s] running egg_info
+[0.941s] writing swarm_interfaces.egg-info/PKG-INFO
+[0.941s] writing dependency_links to swarm_interfaces.egg-info/dependency_links.txt
+[0.941s] writing top-level names to swarm_interfaces.egg-info/top_level.txt
+[0.946s] reading manifest file 'swarm_interfaces.egg-info/SOURCES.txt'
+[0.954s] writing manifest file 'swarm_interfaces.egg-info/SOURCES.txt'
+[1.018s] [100%] Built target ament_cmake_python_build_swarm_interfaces_egg
+[1.061s] Invoked command in '/home/asd/ros2_ws_goat2/build/swarm_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/swarm_interfaces -- -j8 -l8
+[1.065s] Invoking command in '/home/asd/ros2_ws_goat2/build/swarm_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/swarm_interfaces
+[1.118s] -- Install configuration: ""
+[1.118s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/ament_index/resource_index/rosidl_interfaces/swarm_interfaces
+[1.118s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces
+[1.118s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg
+[1.118s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.119s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/path_array.h
+[1.119s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail
+[1.119s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__functions.c
+[1.119s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__functions.h
+[1.119s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__struct.h
+[1.120s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__type_support.h
+[1.120s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action
+[1.121s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail
+[1.121s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__type_support.h
+[1.121s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__functions.h
+[1.122s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__functions.c
+[1.122s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__struct.h
+[1.122s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/string_list_send.h
+[1.123s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/library_path.sh
+[1.123s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/library_path.dsv
+[1.125s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_generator_c.so
+[1.125s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces
+[1.125s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg
+[1.126s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.126s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail
+[1.126s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__rosidl_typesupport_fastrtps_c.h
+[1.127s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action
+[1.127s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail
+[1.128s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__rosidl_typesupport_fastrtps_c.h
+[1.128s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_typesupport_fastrtps_c.so
+[1.128s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces
+[1.128s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg
+[1.128s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail
+[1.129s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__rosidl_typesupport_introspection_c.h
+[1.129s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__type_support.c
+[1.129s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.129s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action
+[1.129s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail
+[1.130s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__type_support.c
+[1.130s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__rosidl_typesupport_introspection_c.h
+[1.130s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_typesupport_introspection_c.so
+[1.131s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_typesupport_c.so
+[1.131s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces
+[1.131s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg
+[1.131s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.132s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/path_array.hpp
+[1.132s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail
+[1.133s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__builder.hpp
+[1.134s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__type_support.hpp
+[1.135s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__struct.hpp
+[1.135s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__traits.hpp
+[1.136s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action
+[1.136s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/string_list_send.hpp
+[1.136s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail
+[1.137s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__traits.hpp
+[1.137s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__builder.hpp
+[1.137s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__struct.hpp
+[1.137s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__type_support.hpp
+[1.137s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces
+[1.138s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg
+[1.138s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.138s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail
+[1.139s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/dds_fastrtps
+[1.139s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__rosidl_typesupport_fastrtps_cpp.hpp
+[1.139s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action
+[1.139s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail
+[1.140s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/dds_fastrtps
+[1.140s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__rosidl_typesupport_fastrtps_cpp.hpp
+[1.140s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.140s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces
+[1.140s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg
+[1.141s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail
+[1.141s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__type_support.cpp
+[1.142s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/msg/detail/path_array__rosidl_typesupport_introspection_cpp.hpp
+[1.142s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action
+[1.142s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail
+[1.142s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__rosidl_typesupport_introspection_cpp.hpp
+[1.142s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/include/swarm_interfaces/swarm_interfaces/action/detail/string_list_send__type_support.cpp
+[1.143s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_typesupport_introspection_cpp.so
+[1.143s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_typesupport_cpp.so
+[1.143s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/pythonpath.sh
+[1.143s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/pythonpath.dsv
+[1.144s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces-0.0.0-py3.10.egg-info
+[1.145s] -- Installing: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[1.147s] -- Installing: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[1.147s] -- Installing: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.147s] -- Installing: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.147s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces
+[1.147s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/_swarm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.147s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/msg
+[1.148s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/msg/_path_array.py
+[1.149s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/msg/_path_array_s.c
+[1.149s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/msg/__init__.py
+[1.149s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/libswarm_interfaces__rosidl_generator_py.so
+[1.149s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/action
+[1.150s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/action/_string_list_send_s.c
+[1.150s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/action/__init__.py
+[1.150s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/action/_string_list_send.py
+[1.150s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/swarm_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.151s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/_swarm_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.151s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/swarm_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.152s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/_swarm_interfaces_s.ep.rosidl_typesupport_c.c
+[1.152s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/__init__.py
+[1.152s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/swarm_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.173s] Listing '/home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces'...
+[1.173s] Listing '/home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/action'...
+[1.173s] Listing '/home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/msg'...
+[1.181s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/swarm_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.182s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/swarm_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.184s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/local/lib/python3.10/dist-packages/swarm_interfaces/swarm_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.187s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/lib/libswarm_interfaces__rosidl_generator_py.so
+[1.189s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/msg/PathArray.idl
+[1.189s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/action/StringListSend.idl
+[1.189s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/msg/PathArray.msg
+[1.189s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/action/StringListSend.action
+[1.189s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/ament_index/resource_index/package_run_dependencies/swarm_interfaces
+[1.189s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/ament_index/resource_index/parent_prefix_path/swarm_interfaces
+[1.190s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/ament_prefix_path.sh
+[1.190s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/ament_prefix_path.dsv
+[1.190s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/path.sh
+[1.190s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/environment/path.dsv
+[1.191s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/local_setup.bash
+[1.191s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/local_setup.sh
+[1.191s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/local_setup.zsh
+[1.191s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/local_setup.dsv
+[1.191s] -- Installing: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/package.dsv
+[1.193s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/ament_index/resource_index/packages/swarm_interfaces
+[1.194s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_generator_cExport.cmake
+[1.196s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.196s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.196s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.196s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.196s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.197s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_cExport.cmake
+[1.197s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.197s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_generator_cppExport.cmake
+[1.197s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.197s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.198s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.198s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.198s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_cppExport.cmake
+[1.198s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.199s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_generator_pyExport.cmake
+[1.199s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/export_swarm_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.199s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/rosidl_cmake-extras.cmake
+[1.199s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfacesConfig.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/cmake/swarm_interfacesConfig-version.cmake
+[1.200s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/swarm_interfaces/share/swarm_interfaces/package.xml
+[1.201s] Invoked command in '/home/asd/ros2_ws_goat2/build/swarm_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/swarm_interfaces

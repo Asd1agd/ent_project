@@ -1,0 +1,22 @@
+[1.272s] Invoking command in '/home/asd/ros2_ws_goat2/src/Qr_action': PYTHONPATH=/home/asd/ros2_ws_goat2/build/Qr_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/Qr_action build --build-base /home/asd/ros2_ws_goat2/build/Qr_action/build install --record /home/asd/ros2_ws_goat2/build/Qr_action/install.log --single-version-externally-managed install_data
+[1.576s] running egg_info
+[1.577s] writing ../../build/Qr_action/Qr_action.egg-info/PKG-INFO
+[1.577s] writing dependency_links to ../../build/Qr_action/Qr_action.egg-info/dependency_links.txt
+[1.577s] writing entry points to ../../build/Qr_action/Qr_action.egg-info/entry_points.txt
+[1.577s] writing requirements to ../../build/Qr_action/Qr_action.egg-info/requires.txt
+[1.577s] writing top-level names to ../../build/Qr_action/Qr_action.egg-info/top_level.txt
+[1.580s] reading manifest file '../../build/Qr_action/Qr_action.egg-info/SOURCES.txt'
+[1.581s] writing manifest file '../../build/Qr_action/Qr_action.egg-info/SOURCES.txt'
+[1.581s] running build
+[1.581s] running build_py
+[1.581s] running install
+[1.581s] running install_lib
+[1.583s] running install_data
+[1.583s] running install_egg_info
+[1.585s] removing '/home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action-0.0.0-py3.10.egg-info' (and everything under it)
+[1.586s] Copying ../../build/Qr_action/Qr_action.egg-info to /home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages/Qr_action-0.0.0-py3.10.egg-info
+[1.586s] running install_scripts
+[1.610s] Installing Qr_client script to /home/asd/ros2_ws_goat2/install/Qr_action/lib/Qr_action
+[1.610s] Installing Qr_server script to /home/asd/ros2_ws_goat2/install/Qr_action/lib/Qr_action
+[1.611s] writing list of installed files to '/home/asd/ros2_ws_goat2/build/Qr_action/install.log'
+[1.644s] Invoked command in '/home/asd/ros2_ws_goat2/src/Qr_action' returned '0': PYTHONPATH=/home/asd/ros2_ws_goat2/build/Qr_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/asd/ros2_ws_goat2/install/Qr_action/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/Qr_action build --build-base /home/asd/ros2_ws_goat2/build/Qr_action/build install --record /home/asd/ros2_ws_goat2/build/Qr_action/install.log --single-version-externally-managed install_data

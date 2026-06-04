@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "micro_ros_custom_interfaces__py",
+		"source" : "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/micro_ros_custom_interfaces__py"
+	}
+}

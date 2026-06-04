@@ -1,0 +1,23 @@
+{
+  "package_name": "micro_ros_custom_interfaces",
+  "output_dir": "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_typesupport_cpp/micro_ros_custom_interfaces",
+  "template_dir": "/opt/ros/humble/share/rosidl_typesupport_cpp/resource",
+  "idl_tuples": [
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces:msg/MicrorosFeedback.idl",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces:msg/MicrorosLog.idl",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces:srv/MicrorosSendGoal.idl",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces:srv/MicrorosCancelGoal.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_typesupport_cpp/__init__.py",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/action__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/humble/share/rosidl_typesupport_cpp/resource/srv__type_support.cpp.em",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces/msg/MicrorosFeedback.idl",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces/msg/MicrorosLog.idl",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces/srv/MicrorosSendGoal.idl",
+    "/home/asd/ros2_ws_goat2/build/micro_ros_custom_interfaces/rosidl_adapter/micro_ros_custom_interfaces/srv/MicrorosCancelGoal.idl"
+  ]
+}

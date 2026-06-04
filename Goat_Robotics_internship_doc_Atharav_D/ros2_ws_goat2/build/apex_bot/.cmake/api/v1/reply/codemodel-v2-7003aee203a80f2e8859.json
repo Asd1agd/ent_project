@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-c992e5e1b7caf6a51bcb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "apex_bot",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "apex_bot_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-apex_bot_uninstall-Release-bf1a497bfa1def65ed36.json",
+					"name" : "apex_bot_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_qr_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_qr_controller-Release-483c07e1e4398030afd5.json",
+					"name" : "nav2_qr_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "qr_detection_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-qr_detection_node-Release-5cee5a4419d9cb5ace6f.json",
+					"name" : "qr_detection_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-79dda5dbc3f7166a4061.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/asd/ros2_ws_goat2/build/apex_bot",
+		"source" : "/home/asd/ros2_ws_goat2/src/apex_bot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

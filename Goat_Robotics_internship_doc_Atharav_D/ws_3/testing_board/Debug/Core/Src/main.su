@@ -1,0 +1,14 @@
+../Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	16	static,ignoring_inline_asm
+../Core/Src/main.c:79:6:safe_printf	144	static
+../Core/Src/main.c:92:6:HAL_CAN_RxFifo0MsgPendingCallback	96	static
+../Core/Src/main.c:127:6:Parse_RFID_Data	16	static
+../Core/Src/main.c:154:6:Print_RFID_Data	16	static
+../Core/Src/main.c:173:6:CAN_Initialize_Filter	48	static
+../Core/Src/main.c:196:6:CAN1_Start_Reception	8	static
+../Core/Src/main.c:218:5:main	16	static
+../Core/Src/main.c:302:6:SystemClock_Config	88	static
+../Core/Src/main.c:344:13:MX_CAN1_Init	8	static
+../Core/Src/main.c:381:13:MX_UART5_Init	8	static
+../Core/Src/main.c:414:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:470:5:_write	32	static
+../Core/Src/main.c:486:6:Error_Handler	4	static,ignoring_inline_asm

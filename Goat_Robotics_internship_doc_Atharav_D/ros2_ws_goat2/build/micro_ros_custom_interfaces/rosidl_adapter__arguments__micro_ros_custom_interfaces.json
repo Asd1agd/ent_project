@@ -1,0 +1,9 @@
+{
+  "package_name": "micro_ros_custom_interfaces",
+  "non_idl_tuples": [
+    "/home/asd/ros2_ws_goat2/src/micro_ros_custom_interfaces:msg/MicrorosFeedback.msg",
+    "/home/asd/ros2_ws_goat2/src/micro_ros_custom_interfaces:msg/MicrorosLog.msg",
+    "/home/asd/ros2_ws_goat2/src/micro_ros_custom_interfaces:srv/MicrorosSendGoal.srv",
+    "/home/asd/ros2_ws_goat2/src/micro_ros_custom_interfaces:srv/MicrorosCancelGoal.srv"
+  ]
+}

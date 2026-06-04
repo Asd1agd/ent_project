@@ -1,0 +1,13 @@
+../Core/Src/main.c:85:6:LoRa_Send	1
+../Core/Src/main.c:90:6:LoRa_Receive_IT_Start	1
+../Core/Src/main.c:94:6:LoRa_Receive_IT_Start2	1
+../Core/Src/main.c:118:6:HAL_UART_RxCpltCallback	4
+../Core/Src/main.c:137:6:HAL_UART_RxCpltCallback2	4
+../Core/Src/main.c:158:6:update_vars	7
+../Core/Src/main.c:225:5:main	3
+../Core/Src/main.c:334:6:SystemClock_Config	3
+../Core/Src/main.c:382:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:415:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:449:13:MX_GPIO_Init	1
+../Core/Src/main.c:477:5:_write	1
+../Core/Src/main.c:488:6:Error_Handler	1

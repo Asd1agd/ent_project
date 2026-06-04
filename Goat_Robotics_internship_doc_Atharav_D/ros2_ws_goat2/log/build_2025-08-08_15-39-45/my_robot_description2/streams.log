@@ -1,0 +1,30 @@
+[0.776s] Invoking command in '/home/asd/ros2_ws_goat2/build/my_robot_description2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/my_robot_description2 -- -j8 -l8
+[0.899s] Invoked command in '/home/asd/ros2_ws_goat2/build/my_robot_description2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/my_robot_description2 -- -j8 -l8
+[0.901s] Invoking command in '/home/asd/ros2_ws_goat2/build/my_robot_description2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/my_robot_description2
+[0.924s] -- Install configuration: ""
+[0.924s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//urdf
+[0.926s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//urdf/mobile_base.ros2_control.xacro
+[0.927s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//urdf/my_robot.urdf.xacro
+[0.927s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//urdf/common_properties.xacro
+[0.927s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//urdf/mobile_base.xacro
+[0.927s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//launch
+[0.928s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//launch/display.launch.xml
+[0.928s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//launch/display.launch.py
+[0.928s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//rviz
+[0.928s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2//rviz/urdf_config.rviz
+[0.928s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/ament_index/resource_index/package_run_dependencies/my_robot_description2
+[0.928s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/ament_index/resource_index/parent_prefix_path/my_robot_description2
+[0.929s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/environment/ament_prefix_path.sh
+[0.929s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/environment/ament_prefix_path.dsv
+[0.929s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/environment/path.sh
+[0.931s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/environment/path.dsv
+[0.931s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/local_setup.bash
+[0.932s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/local_setup.sh
+[0.932s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/local_setup.zsh
+[0.932s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/local_setup.dsv
+[0.932s] -- Installing: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/package.dsv
+[0.933s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/ament_index/resource_index/packages/my_robot_description2
+[0.933s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/cmake/my_robot_description2Config.cmake
+[0.933s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/cmake/my_robot_description2Config-version.cmake
+[0.934s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_description2/share/my_robot_description2/package.xml
+[0.979s] Invoked command in '/home/asd/ros2_ws_goat2/build/my_robot_description2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/my_robot_description2

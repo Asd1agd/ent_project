@@ -1,0 +1,30 @@
+config:
+  wheel_radius: 0.085
+  encoder_ticks_per_rev: 16384
+  robot_width: 0.445
+  control_rate: 50.0
+  distance_tolerance: 0.008
+  angle_tolerance: 0.0087
+  max_linear_speed: 1.0
+  max_angular_speed: 1.2
+
+dm_map:
+  QR001:
+    north:
+      target_dm: "QR002"
+      distance: 2.0
+      angle: 0.0
+    east:
+      target_dm: "QR003"
+      distance: 1.5
+      angle: 1.57
+  QR002:
+    south:
+      target_dm: "QR001"
+      distance: 2.0
+      angle: 3.14
+  QR003:
+    west:
+      target_dm: "QR001"
+      distance: 1.5
+      angle: -1.57

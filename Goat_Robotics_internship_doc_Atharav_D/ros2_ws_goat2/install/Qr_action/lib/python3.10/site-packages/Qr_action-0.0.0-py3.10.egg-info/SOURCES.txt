@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/Qr_action/Qr_action.egg-info/PKG-INFO
+../../build/Qr_action/Qr_action.egg-info/SOURCES.txt
+../../build/Qr_action/Qr_action.egg-info/dependency_links.txt
+../../build/Qr_action/Qr_action.egg-info/entry_points.txt
+../../build/Qr_action/Qr_action.egg-info/requires.txt
+../../build/Qr_action/Qr_action.egg-info/top_level.txt
+../../build/Qr_action/Qr_action.egg-info/zip-safe
+Qr_action/Qr_client.py
+Qr_action/Qr_server.py
+Qr_action/__init__.py
+resource/Qr_action
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

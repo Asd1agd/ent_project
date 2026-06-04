@@ -1,0 +1,39 @@
+[0.529s] Invoking command in '/home/asd/ros2_ws_goat2/build/apex_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/apex_bot -- -j8 -l8
+[0.643s] [ 50%] Built target nav2_qr_controller
+[0.646s] [100%] Built target qr_detection_node
+[0.696s] Invoked command in '/home/asd/ros2_ws_goat2/build/apex_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/apex_bot -- -j8 -l8
+[0.698s] Invoking command in '/home/asd/ros2_ws_goat2/build/apex_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/apex_bot
+[0.710s] -- Install configuration: "Release"
+[0.710s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/lib/libnav2_qr_controller.so
+[0.711s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/lib/apex_bot/qr_detection_node
+[0.711s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include/
+[0.711s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include//nav2_qr_controller
+[0.711s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include//nav2_qr_controller/qr_controller.hpp
+[0.711s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/include//nav2_qr_controller/qr_navigate_action.hpp
+[0.712s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/config
+[0.712s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/config/dm_map.yaml
+[0.712s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/config/qr_controller_params.yaml
+[0.712s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/launch
+[0.712s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/qr_controller_plugin.xml
+[0.712s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/library_path.sh
+[0.713s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/library_path.dsv
+[0.713s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/package_run_dependencies/apex_bot
+[0.713s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/parent_prefix_path/apex_bot
+[0.713s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/ament_prefix_path.sh
+[0.713s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/ament_prefix_path.dsv
+[0.713s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/path.sh
+[0.714s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/environment/path.dsv
+[0.714s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.bash
+[0.715s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.sh
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.zsh
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/local_setup.dsv
+[0.716s] -- Installing: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/package.dsv
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/packages/apex_bot
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/ament_index/resource_index/nav2_core__pluginlib__plugin/apex_bot
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/ament_cmake_export_libraries-extras.cmake
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.716s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/apex_botConfig.cmake
+[0.717s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/cmake/apex_botConfig-version.cmake
+[0.717s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/apex_bot/share/apex_bot/package.xml
+[0.717s] Invoked command in '/home/asd/ros2_ws_goat2/build/apex_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/apex_bot

@@ -1,0 +1,25 @@
+[0.749s] Invoking command in '/home/asd/ros2_ws_goat2/build/my_robot_bringup2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/my_robot_bringup2 -- -j8 -l8
+[0.850s] Invoked command in '/home/asd/ros2_ws_goat2/build/my_robot_bringup2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --build /home/asd/ros2_ws_goat2/build/my_robot_bringup2 -- -j8 -l8
+[0.884s] Invoking command in '/home/asd/ros2_ws_goat2/build/my_robot_bringup2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/my_robot_bringup2
+[0.917s] -- Install configuration: ""
+[0.917s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2//config
+[0.917s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2//config/my_robot_controllers.yaml
+[0.917s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2//launch
+[0.918s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2//launch/my_robot.launch.xml
+[0.918s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2//launch/my_robot.launch.py
+[0.918s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup2
+[0.918s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup2
+[0.918s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/environment/ament_prefix_path.sh
+[0.918s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/environment/ament_prefix_path.dsv
+[0.919s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/environment/path.sh
+[0.919s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/environment/path.dsv
+[0.919s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.bash
+[0.919s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.sh
+[0.920s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.zsh
+[0.920s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.dsv
+[0.920s] -- Installing: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/package.dsv
+[0.920s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/ament_index/resource_index/packages/my_robot_bringup2
+[0.920s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/cmake/my_robot_bringup2Config.cmake
+[0.920s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/cmake/my_robot_bringup2Config-version.cmake
+[0.921s] -- Up-to-date: /home/asd/ros2_ws_goat2/install/my_robot_bringup2/share/my_robot_bringup2/package.xml
+[0.930s] Invoked command in '/home/asd/ros2_ws_goat2/build/my_robot_bringup2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/asd/ros2_ws_goat2/install/multi_robo_simulator:/home/asd/ros2_ws_goat2/install/micro_ros_server:/home/asd/ros2_ws_goat2/install/Qr_action:/home/asd/ros2_ws9/install/my_goat_pkg:/home/asd/ros2_ws7/install/my_py_pkg_anscer:/home/asd/ros2_ws4/install/esp_wifi:/home/asd/ros2_ws4/install/maping_odom:/home/asd/ros2_ws/install/turtlesim_catch_them_all:/home/asd/ros2_ws/install/my_py_pkg:/opt/ros/humble /usr/bin/cmake --install /home/asd/ros2_ws_goat2/build/my_robot_bringup2

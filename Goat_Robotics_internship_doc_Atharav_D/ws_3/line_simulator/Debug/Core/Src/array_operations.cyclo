@@ -1,0 +1,10 @@
+../Core/Src/array_operations.c:13:6:arr_print	5
+../Core/Src/array_operations.c:39:6:pop	4
+../Core/Src/array_operations.c:49:6:pop_all	4
+../Core/Src/array_operations.c:62:6:del	4
+../Core/Src/array_operations.c:73:6:apend	2
+../Core/Src/array_operations.c:83:5:is_colinear	2
+../Core/Src/array_operations.c:91:5:qr_to_id	27
+../Core/Src/array_operations.c:124:6:get_qr_xy	26
+../Core/Src/array_operations.c:166:6:arr_trimer	4
+../Core/Src/array_operations.c:187:6:string_to_arr	5

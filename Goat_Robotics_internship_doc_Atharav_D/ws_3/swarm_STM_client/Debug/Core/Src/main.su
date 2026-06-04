@@ -1,0 +1,13 @@
+../Core/Src/main.c:85:6:LoRa_Send	16	static
+../Core/Src/main.c:90:6:LoRa_Receive_IT_Start	8	static
+../Core/Src/main.c:94:6:LoRa_Receive_IT_Start2	8	static
+../Core/Src/main.c:118:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/main.c:137:6:HAL_UART_RxCpltCallback2	16	static
+../Core/Src/main.c:158:6:update_vars	16	static
+../Core/Src/main.c:225:5:main	16	static
+../Core/Src/main.c:334:6:SystemClock_Config	88	static
+../Core/Src/main.c:382:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:415:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:449:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:477:5:_write	24	static
+../Core/Src/main.c:488:6:Error_Handler	4	static,ignoring_inline_asm

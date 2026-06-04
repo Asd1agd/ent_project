@@ -1,0 +1,142 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/asd/ros2_ws_goat2/build/goat_robo_discription
+-- Install configuration: ""
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/goat robo
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/goat robo/goat_robo.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/imu_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 4 11 july/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/imu_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 18 july/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 5 16 july/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 2/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 0 woking/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/my_robot.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/mobile_base_gazebo.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/bkp/bkp 1/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/lidar_sensor.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/common_properties.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/testbed.gazebo
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/materials.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/testbed.urdf.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/testbed/testbed.trans
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//urdf/mobile_base.xacro
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/gazibo_goat.launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/bringup_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/cloned_multi_tb3_simulation_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/localization_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/navigation_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/tb3_simulation_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/unique_multi_tb3_simulation_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/slam_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/tmp/rviz_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_nav2_bringup_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_localization_launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/multi_robot_bringup.launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_robo_sim_3dmap.launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_robo_sim_nav2.launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/gazibo_goat_spawn.launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//launch/goat_robo_sim.launch.py
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz/robot_config.rviz
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz/tb3_navigation2.rviz
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//rviz/robot_config2.rviz
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot5_bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot2_bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot6_bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot1_bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/gz_bridge_config.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot4_bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//config/robot3_bridge_config_template.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/tugbot_warehouse (copy).sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/warehouse_smaller.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/my_world.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/tugbot_warehouse.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/wrhouse_sl.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/test_world.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//world/my_world2.sdf
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/dummy_link_1.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/imu_link_1.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_4.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/right_wheel_1.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_2.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_1.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/lidar_link_1.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/caster_3.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/left_wheel_1.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//meshes/base_link.stl
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//map
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//map/my_map.pgm
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//map/my_map.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config/glim_cpu_config.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config/nav2_params.yaml
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription//yaml_config/glim_config.json
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/ament_index/resource_index/package_run_dependencies/goat_robo_discription
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/ament_index/resource_index/parent_prefix_path/goat_robo_discription
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/ament_prefix_path.sh
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/ament_prefix_path.dsv
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/path.sh
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/environment/path.dsv
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.bash
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.sh
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.zsh
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/local_setup.dsv
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/package.dsv
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/ament_index/resource_index/packages/goat_robo_discription
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/cmake/goat_robo_discriptionConfig.cmake
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/cmake/goat_robo_discriptionConfig-version.cmake
+-- Installing: /home/asd/ros2_ws_goat2/install/goat_robo_discription/share/goat_robo_discription/package.xml

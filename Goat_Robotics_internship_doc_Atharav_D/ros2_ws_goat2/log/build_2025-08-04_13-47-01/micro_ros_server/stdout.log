@@ -1,0 +1,43 @@
+running egg_info
+creating ../../build/micro_ros_server/micro_ros_server.egg-info
+writing ../../build/micro_ros_server/micro_ros_server.egg-info/PKG-INFO
+writing dependency_links to ../../build/micro_ros_server/micro_ros_server.egg-info/dependency_links.txt
+writing entry points to ../../build/micro_ros_server/micro_ros_server.egg-info/entry_points.txt
+writing requirements to ../../build/micro_ros_server/micro_ros_server.egg-info/requires.txt
+writing top-level names to ../../build/micro_ros_server/micro_ros_server.egg-info/top_level.txt
+writing manifest file '../../build/micro_ros_server/micro_ros_server.egg-info/SOURCES.txt'
+reading manifest file '../../build/micro_ros_server/micro_ros_server.egg-info/SOURCES.txt'
+writing manifest file '../../build/micro_ros_server/micro_ros_server.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/asd/ros2_ws_goat2/build/micro_ros_server/build
+creating /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib
+creating /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server
+copying micro_ros_server/qr_array_proceser.py -> /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server
+copying micro_ros_server/qr_array_server.py -> /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server
+copying micro_ros_server/__init__.py -> /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server
+copying micro_ros_server/Odom_generator.py -> /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server
+running install
+running install_lib
+creating /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server
+copying /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server/qr_array_proceser.py -> /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server
+copying /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server/qr_array_server.py -> /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server
+copying /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server/__init__.py -> /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server
+copying /home/asd/ros2_ws_goat2/build/micro_ros_server/build/lib/micro_ros_server/Odom_generator.py -> /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server
+byte-compiling /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server/qr_array_proceser.py to qr_array_proceser.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server/qr_array_server.py to qr_array_server.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server/Odom_generator.py to Odom_generator.cpython-310.pyc
+running install_data
+creating /home/asd/ros2_ws_goat2/install/micro_ros_server/share/ament_index
+creating /home/asd/ros2_ws_goat2/install/micro_ros_server/share/ament_index/resource_index
+creating /home/asd/ros2_ws_goat2/install/micro_ros_server/share/ament_index/resource_index/packages
+copying resource/micro_ros_server -> /home/asd/ros2_ws_goat2/install/micro_ros_server/share/ament_index/resource_index/packages
+copying package.xml -> /home/asd/ros2_ws_goat2/install/micro_ros_server/share/micro_ros_server
+running install_egg_info
+Copying ../../build/micro_ros_server/micro_ros_server.egg-info to /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/python3.10/site-packages/micro_ros_server-0.0.1-py3.10.egg-info
+running install_scripts
+Installing Odom_generator script to /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/micro_ros_server
+Installing qr_array_proceser script to /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/micro_ros_server
+Installing qr_array_server script to /home/asd/ros2_ws_goat2/install/micro_ros_server/lib/micro_ros_server
+writing list of installed files to '/home/asd/ros2_ws_goat2/build/micro_ros_server/install.log'

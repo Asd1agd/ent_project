@@ -1,0 +1,4 @@
+[console_scripts]
+Qr_client = Qr_action.Qr_client:main
+Qr_server = Qr_action.Qr_server:main
+
